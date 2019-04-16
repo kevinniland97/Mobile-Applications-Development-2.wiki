@@ -1,1 +1,6 @@
-temp
+Aesthetically, the app is laid out in a logical manner. The user first enters their input. They then load all languages into the picker, and subsequently pick the language they wish to their text into. They can then press Translate to translate the text. An important thing to note is that once the user translates their text, this translation is saved to a Mongo database.
+
+ While I could discuss every design choice I made for the application, I've decided to only discuss the most important ones below:
+
+### LoadLanguages
+This function has gone through a few iterations. At first, this function was being called in the EntText_TextChanged function. However, since it was being called every time the user entered text, this method slowed the application dramatically. I then tried several methods to have the method be called automatically once the application started (as documented on the [Problems Encountered and Appropriate Solutions](https://github.com/kevinniland97/Mobile-Applications-Development-2/wiki/Problems-Encountered-and-Appropriate-Solutions) page), however none of these seemed to work.
