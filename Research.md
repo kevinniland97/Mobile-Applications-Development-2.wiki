@@ -83,4 +83,4 @@ While you can easily read in a file using StreamReader in C#, this method didn't
 * If the file isn't null, the name of the file is displayed on screeen. The contents of the file are also stored in a DataArray. This DataArray, of which the bytes have decoded into a string, are read into the entry box, allowing the user to essentially translate the file.
 
 ## Speech-To-Text
-As an extra feature, I wanted to have a way for the user to be able to translate text using speech-to-text functionality. Currently, this feature only works on the Android feature of the application. The functionality is implemented using the plugin
+As an extra feature, I wanted to have a way for the user to be able to translate text using speech-to-text functionality. Currently, this feature only works on the Android feature of the application. The functionality is implemented using the plugin `CurrentActivity` in conjunction with Android's native speech library. Please refer to the comments and code in the following interface and classes to see how the STT functionality is implemented: IVoiceRecognition, SpeechToTextImplementation, MainActivity, MainApplication.
