@@ -6,3 +6,6 @@ I had a few problems getting this to work the way I intended it to. At first, I 
 I then tried to use [TaskFactory.StartNew](https://docs.microsoft.com/en-us/dotnet/api/system.threading.tasks.taskfactory.startnew?view=netframework-4.7.2), as suggested by [Aaron Hannon](https://github.com/aaronhannon). This method would allow the method to run in the background, allowing the user to use the application normally while waiting for the languages to load into the picker. [TRY AGAIN] This didn't work either, although I suspect I might not have been doing it the correct way (code for this has been commented out).
 
 In the end, I decided to load the languages to using a simple button click. The languages will be loaded into the picker once the user has entered a piece of text, read in a file, or used to speech-to-text to provide text.
+
+## EntText_Changed
+At first, I was calling the LoadLanguages function in this function. However, due to the nature of a TextChangedEvent, the LoadLanguage function was being called every time the user would type. This would cause massive hits to performance and would slow down the application dramatically. Please refer to the **LoadLanguages** section to see methods to avoid this.
