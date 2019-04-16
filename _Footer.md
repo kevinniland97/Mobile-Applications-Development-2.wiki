@@ -1,0 +1,5 @@
+* [Yandex Translate API](https://tech.yandex.com/translate/)
+* [JSON](http://www.json.org/)
+* [RestSharp](http://restsharp.org/)
+* [What is RestSharp?](https://stackify.com/restsharp/)
+* [Xamarin.Plugin.FilePicker](https://forums.xamarin.com/discussion/148348/xamarin-plugin-filepicker)
