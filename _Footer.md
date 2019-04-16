@@ -3,3 +3,4 @@
 * [RestSharp](http://restsharp.org/)
 * [What is RestSharp?](https://stackify.com/restsharp/)
 * [Xamarin.Plugin.FilePicker](https://forums.xamarin.com/discussion/148348/xamarin-plugin-filepicker)
+* [Plugin.CurrentActivity](https://www.nuget.org/packages/Plugin.CurrentActivity/)
