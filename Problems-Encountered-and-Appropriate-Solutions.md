@@ -9,3 +9,6 @@ In the end, I decided to load the languages to using a simple button click. The 
 
 ## EntText_Changed
 At first, I was calling the LoadLanguages function in this function. However, due to the nature of a TextChangedEvent, the LoadLanguage function was being called every time the user would type. This would cause massive hits to performance and would slow down the application dramatically. Please refer to the **LoadLanguages** section to see methods to avoid this.
+
+## Displaying collection in actual application
+Due to time constraints and starting on this functionality too close to the deadline, I was unable get the collection from MLab displaying in the application itself. I've subsequently removed the History page.
