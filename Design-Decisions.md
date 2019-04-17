@@ -1,4 +1,4 @@
-Aesthetically, the app is laid out in a logical manner. The user first enters their input. They then load all languages into the picker, and subsequently pick the language they wish to their text into. They can then press Translate to translate the text. An important thing to note is that once the user translates their text, this translation is saved to a Mongo database.
+Aesthetically, the app is laid out in a logical manner. The user first enters their input. They then load all languages into the picker, and subsequently pick the language they wish to their text into. They can then press Translate to translate the text. **An important thing to note is that once the user translates their text, this translation is saved to a Mongo database.**
 
  While I could discuss every design choice I made for the application, I've decided to only discuss the most important ones below:
 
